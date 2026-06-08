@@ -1,0 +1,31 @@
+{
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "description": "A unified, OpenAI-compatible gateway to 300+ LLMs from many providers (OpenAI, Anthropic, Google, Meta, DeepSeek, Mistral, and more) behind one API key — with automatic provider routing, fallbacks, model/price discovery, and usage/credit tracking.",
+  "website": "https://openrouter.ai",
+  "docsUrl": "https://openrouter.ai/docs",
+  "categories": ["LLM Gateways", "AI Model Providers"],
+  "tags": ["llm", "gateway", "router", "openai-compatible", "chat", "models", "fallback", "agents"],
+  "auth": "Bearer token (Authorization header). Optional HTTP-Referer / X-Title headers for app ranking.",
+  "pricing": "Usage-based, billed per token by model; many models offer a free tier",
+  "docs": { "api": true, "mcp": true, "skill": true },
+  "mcpTools": [
+    "openrouter_chat",
+    "openrouter_models",
+    "openrouter_model_endpoints",
+    "openrouter_key",
+    "openrouter_credits",
+    "openrouter_request"
+  ],
+  "envVars": ["OPENROUTER_API_KEY"],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-chat-completions.md",
+    "api-docs/02-api-reference/02-models.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/openrouter",
+  "logo": "/logos/providers/openrouter.png"
+}

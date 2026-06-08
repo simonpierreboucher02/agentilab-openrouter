@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "openrouter": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "OPENROUTER_API_KEY": "your_api_key",
+        "OPENROUTER_TITLE": "AgentiLab",
+        "OPENROUTER_REFERER": "https://www.agentilab.ai",
+        "OPENROUTER_TIMEOUT_MS": "60000",
+        "OPENROUTER_MAX_RETRIES": "3",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}
